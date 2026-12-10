@@ -1,0 +1,10 @@
+
+compound_id,compound_name,smiles
+CMP001,Aspirin,CC(=O)Oc1ccccc1C(=O)O
+CMP002,Salicylic acid,O=C(O)c1ccccc1O
+CMP003,Methyl salicylate,COC(=O)c1ccccc1O
+CMP004,Acetaminophen,CC(=O)Nc1ccc(O)cc1
+CMP005,Phenacetin,CCOc1ccc(NC(C)=O)cc1
+CMP006,Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O
+CMP007,Naproxen,COc1ccc2cc(ccc2c1)[C@@H](C)C(=O)O
+CMP008,Caffeine,CN1C(=O)N(C)c2ncn(C)c2C1=O

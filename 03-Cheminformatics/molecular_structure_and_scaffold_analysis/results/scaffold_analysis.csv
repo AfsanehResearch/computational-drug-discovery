@@ -1,0 +1,9 @@
+compound_id,compound_name,smiles,molecular_weight,scaffold_status,scaffold_smiles,atom_count,bond_count,ring_count,aromatic_atom_count,aromatic_bond_count,carbon_count,heteroatom_count,element_counts
+CMP001,Aspirin,CC(=O)Oc1ccccc1C(=O)O,180.15899999999996,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP002,Salicylic acid,O=C(O)c1ccccc1O,138.12199999999999,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP003,Methyl salicylate,COC(=O)c1ccccc1O,152.14899999999997,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP004,Acetaminophen,CC(=O)Nc1ccc(O)cc1,151.165,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP005,Phenacetin,CCOc1ccc(NC(C)=O)cc1,179.219,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP006,Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O,206.28499999999997,scaffold_found,c1ccccc1,6,6,1,6,6,6,0,"{""C"": 6}"
+CMP007,Naproxen,COc1ccc2cc(ccc2c1)[C@@H](C)C(=O)O,230.26299999999998,scaffold_found,c1ccc2ccccc2c1,10,11,2,10,11,10,0,"{""C"": 10}"
+CMP008,Caffeine,CN1C(=O)N(C)c2ncn(C)c2C1=O,194.19399999999996,scaffold_found,O=c1[nH]c(=O)c2[nH]cnc2[nH]1,11,12,2,9,10,5,6,"{""C"": 5, ""N"": 4, ""O"": 2}"

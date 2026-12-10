@@ -1,0 +1,20 @@
+{
+  "analysis_record_count": 8,
+  "duplicate_id_record_count": 0,
+  "input_count": 8,
+  "invalid_compound_count": 0,
+  "overall_validation_passed": true,
+  "valid_compound_count": 8,
+  "validation": {
+    "semantic_validation": {
+      "error_count": 0,
+      "errors": [],
+      "passed": true
+    },
+    "structural_cross_validation": {
+      "error_count": 0,
+      "errors": [],
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,4 @@
+scaffold_smiles,compound_count,compound_ids,compound_names
+O=c1[nH]c(=O)c2[nH]cnc2[nH]1,1,"[""CMP008""]","[""Caffeine""]"
+c1ccc2ccccc2c1,1,"[""CMP007""]","[""Naproxen""]"
+c1ccccc1,6,"[""CMP001"", ""CMP002"", ""CMP003"", ""CMP004"", ""CMP005"", ""CMP006""]","[""Aspirin"", ""Salicylic acid"", ""Methyl salicylate"", ""Acetaminophen"", ""Phenacetin"", ""Ibuprofen""]"
